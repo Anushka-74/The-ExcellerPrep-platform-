@@ -5,8 +5,9 @@
 ---
 
 ## 📋 Quick Links & Launch
+- **Live Website (GitHub Pages):** [https://anushka-74.github.io/The-ExcellerPrep-platform-/](https://anushka-74.github.io/The-ExcellerPrep-platform-/)
+- **Live Presentation Slides:** [https://anushka-74.github.io/The-ExcellerPrep-platform-/slides.html](https://anushka-74.github.io/The-ExcellerPrep-platform-/slides.html)
 - **Live Local App:** [http://localhost:3000](http://localhost:3000)
-- **Built-in Presentation Slides:** [http://localhost:3000/slides.html](http://localhost:3000/slides.html)
 - **1-Click Windows Runner:** Double-click `run.bat` or `start-presentation.bat`
 
 ---
